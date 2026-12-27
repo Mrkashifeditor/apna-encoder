@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: apna-encoder
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /status
+    envVars:
+      - key: ENCODER_ACCESS_CODE
+        sync: false
